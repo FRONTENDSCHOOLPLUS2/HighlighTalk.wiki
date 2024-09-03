@@ -120,7 +120,7 @@ export type TodoItemWithoutIdType = Omit<TodoItem, 'id'>;
 - `any`와 `as`의 유혹을 이겨낸다. (→ 시크릿키같은 경우 `as` 활용 인정)
 - 제네릭은 필요할 때만 쓴다.
 
-## types 디렉터리에 관해
+## 📍 types 디렉터리에 관해
 
 - root 경로에 `/types` 폴더 생성, `index.ts`에서 export하는 방식 사용
 - 지역적으로 쓰이는 type들을 간소화하기 위하여 해당 루트 옆 따로 작성하는 경우 허용
