@@ -24,5 +24,16 @@
 </ul>
 </details>
 
+<details>
+  <summary>
+    💬 회의록
+   </summary>
+<ul>
+  <li><a href="https://github.com/FRONTENDSCHOOLPLUS2/HighlighTalk/wiki/%ED%83%80%EC%9E%85-%EC%BB%A8%EB%B2%A4%EC%85%98">🚀 작성중</a></li>
+  <li><a href="https://github.com/FRONTENDSCHOOLPLUS2/HighlighTalk/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98">🚀 작성중</a></li>
+  <li><a href="https://github.com/FRONTENDSCHOOLPLUS2/HighlighTalk/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">🚀 작성중</a></li>
+</ul>
+</details>
+
 
 
