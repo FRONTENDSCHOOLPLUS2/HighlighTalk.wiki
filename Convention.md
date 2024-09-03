@@ -44,7 +44,7 @@ const removeData = () =&gt; {};
 </code></pre>
 <h1>컴포넌트 컨벤션</h1>
 <h2><strong>📍 Component</strong></h2>
-<h2>컴포넌트의 선언</h2>
+<h2>📍 컴포넌트의 선언</h2>
 <ul>
 <li>컴포넌트의 기본 골격을 구성하는 함수를 제외한 나머지 유틸 함수들은 화살표 함수를 사용한다. (UI 담당 / 기능 담당의 구분 측면)</li>
 <li>컴포넌트는 default export를 사용한다.</li>
@@ -58,7 +58,7 @@ export default MyComponent;
 <ul>
 <li>export default async function 은 너무 길어지잖음</li>
 </ul>
-<h2>컴포넌트 작성 방식</h2>
+<h2>📍 컴포넌트 작성 방식</h2>
 <h3>Props</h3>
 <pre><code class="language-jsx">interface MyComponentPropType {
 	id: string,
@@ -83,7 +83,7 @@ export default MyComponent;
 </ul>
 </li>
 </ul>
-<h2>Layout 명명</h2>
+<h2>📍 Layout 명명</h2>
 <ul>
 <li>레이아웃 컴포넌트의 명명은 <code>*--Layout</code> 으로 한다.</li>
 </ul>
