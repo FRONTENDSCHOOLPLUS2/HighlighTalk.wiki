@@ -20,4 +20,16 @@ https://github.com/yeodahui
 ## 윤우중
 https://github.com/woojoung1217
 
+# 협업 방식
 
+
+1. 이슈 작성 (→ 이슈 넘버 #n)  
+2. Feat/#n 으로 브랜치 생성 후 작업 
+3. PR 전에 할 일
+- develop 브랜치를 우선 최신화
+git switch develop → git pull origin develop 
+- 작업 브랜치로 가서 rebase 
+git switch Feat/#2 → git rebase develop 
+- rebase 마친 작업 브랜치를 remote에 푸시
+git push origin Feat/#2
+4. PR에 대한 팀원의 리뷰 확인 후 셀프로 머지 (옵션은 가능한 한 rebase and merge 이용) 
