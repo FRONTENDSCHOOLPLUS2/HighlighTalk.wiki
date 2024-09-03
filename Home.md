@@ -1,1 +1,8 @@
-Welcome to the HighlighTalk wiki!
+
+# HighlighTalk (하이라이톡)
+AI 기반 메신저 분석 서비스 📈 
+
+AI가 보는 우리 톡방은 어떨까?
+하이라이톡 서비스로 카카오톡 대화를 AI로 분석해보세요!  
+대화방에서 나눈 이야기들을 GPT-4omini 모델을 통해 정밀하게 분석해드립니다.
+
