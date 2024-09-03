@@ -28,8 +28,9 @@ Props 타입명 | 컴포넌트 이름 + PropType | interface FooPropType { ... }
 <h2><strong>📍 API Method (CRUD)</strong></h2>
 <p>CRUD 기능의 함수를 구현할 때에는 아래와 같은 네이밍</p>
 <pre><code class="language-jsx">
+
 // Create 
-const createData = () =&gt; {}; 
+const createData = () =&gt; {};  
 
 // Read 
 const fetchData = () =&gt; {};
