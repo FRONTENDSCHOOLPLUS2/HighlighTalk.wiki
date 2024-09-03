@@ -174,7 +174,7 @@ HotFix | 긴급 버그 수정
 WIP | Work In Process. 중간 세이브 포인트
 
 
-<h2>📍 rule</h1>
+<h2>📍 rule</h2>
 <ol>
 <li><code>Prefix: 커밋 내용 #num</code></li>
 <li>간략하고 핵심적인 부분만 작성한다.
