@@ -156,7 +156,7 @@ GitFlow 방식을 사용하며, main, develop, feature, hotfix 4가지의 브랜
 <ul>
 <li>husky를 이용한 커밋 검사를 진행한다. ( 이슈 번호 붙였는지 Prefix 붙였는지 ~)</li>
 </ul>
-<h1>Commit Prefix</h1>
+<h2>📍 Commit Prefix</h1>
 
 커밋 헤더 | 설명
 -- | --
@@ -174,7 +174,7 @@ HotFix | 긴급 버그 수정
 WIP | Work In Process. 중간 세이브 포인트
 
 
-<h1>rule</h1>
+<h2>📍 rule</h1>
 <ol>
 <li><code>Prefix: 커밋 내용 #num</code></li>
 <li>간략하고 핵심적인 부분만 작성한다.
